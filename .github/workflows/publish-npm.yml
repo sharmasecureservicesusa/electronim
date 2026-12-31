@@ -13,11 +13,7 @@
 #   limitations under the License.
 name: Publish NPM
 
-on:
-  push:
-    tags:
-    - '*'
-
+on: workflow_dispatch
 jobs:
   npm:
     name: NPM Publish
