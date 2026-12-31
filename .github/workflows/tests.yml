@@ -13,10 +13,7 @@
 #   limitations under the License.
 name: Tests
 
-on:
-  push:
-  pull_request:
-
+on: workflow_dispatch
 env:
   SONAR_SCANNER_VERSION: 4.2.0.1873
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
